@@ -2,7 +2,7 @@
 
 import Link from 'next/link'
 import { useState } from 'react'
-import styles from '../styles/page.module.css'
+import styles from '../../styles/page.module.css'
 
 export default function Contact() {
   const [formData, setFormData] = useState({
